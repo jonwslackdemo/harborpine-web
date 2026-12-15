@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbor &amp; Pine Coffee | Small-batch coffee from the coast</title>
+  <meta name="description" content="Harbor & Pine Coffee roasts small-batch coffee on the waterfront. Order ahead, find a café, or join Harbor Rewards.">
+  <link rel="icon" href="assets/img/logo.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="bg-cream text-ink font-body">
+
+  <header class="bg-pine text-cream">
+    <nav class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/img/logo.svg" alt="Harbor &amp; Pine Coffee" class="h-10 w-10">
+        <span class="font-display text-xl tracking-wide">Harbor &amp; Pine</span>
+      </a>
+      <ul class="hidden md:flex gap-8 text-sm uppercase tracking-widest">
+        <li><a href="index.html" class="hover:text-copper">Home</a></li>
+        <li><a href="menu.html" class="hover:text-copper">Menu</a></li>
+        <li><a href="locations.html" class="hover:text-copper">Locations</a></li>
+        <li><a href="about.html" class="hover:text-copper">Our story</a></li>
+      </ul>
+      <button id="menu-toggle" class="md:hidden p-2" aria-label="Open menu" aria-expanded="false">
+        <span class="block w-6 h-0.5 bg-cream mb-1.5"></span>
+        <span class="block w-6 h-0.5 bg-cream mb-1.5"></span>
+        <span class="block w-6 h-0.5 bg-cream"></span>
+      </button>
+    </nav>
+    <ul id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-3 text-sm uppercase tracking-widest">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="locations.html">Locations</a></li>
+      <li><a href="about.html">Our story</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="bg-pine text-cream">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center px-6 pt-10 pb-20">
+        <div>
+          <p class="uppercase tracking-[0.3em] text-copper text-sm mb-4">Roasted on the waterfront</p>
+          <h1 class="font-display text-5xl md:text-6xl leading-tight mb-6">Coffee worth the walk to the harbor.</h1>
+          <p class="text-lg text-cream/80 mb-8 max-w-md">Small-batch beans, roasted every morning a few steps from the boats. Skip the queue and order ahead from any of our three cafés.</p>
+          <div class="flex flex-wrap gap-4">
+            <a href="menu.html#order-ahead" class="bg-copper text-white px-6 py-3 rounded-full font-semibold hover:bg-copper/90">Order ahead</a>
+            <a href="locations.html" class="border border-cream/40 px-6 py-3 rounded-full hover:bg-cream/10">Find a café</a>
+          </div>
+        </div>
+        <img src="assets/img/hero.svg" alt="A steaming cup of Harbor &amp; Pine coffee beside a harbor at sunrise" class="w-full rounded-3xl shadow-2xl">
+      </div>
+    </section>
+
+    <!-- Seasonal specials -->
+    <section id="specials" class="max-w-6xl mx-auto px-6 py-20">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <img src="assets/img/placeholder.svg" alt="Seasonal specials" class="w-full rounded-3xl">
+        <div>
+          <p class="uppercase tracking-[0.3em] text-copper text-sm mb-3">Seasonal specials</p>
+          <h2 class="font-display text-4xl mb-4">Maple Pecan Latte is back</h2>
+          <p class="text-lg text-ink/70 mb-6">Our autumn favourite returns: espresso, steamed milk, real maple syrup and toasted pecan, finished with a pinch of sea salt from the bay.</p>
+          <a href="menu.html" class="text-pine font-semibold underline underline-offset-4">See the full menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rewards -->
+    <section class="bg-harbor text-cream">
+      <div class="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-3 gap-8 text-center">
+        <div>
+          <p class="font-display text-4xl text-copper mb-2">12</p>
+          <p class="text-cream/80">stars earns a free drink</p>
+        </div>
+        <div>
+          <p class="font-display text-4xl text-copper mb-2">3</p>
+          <p class="text-cream/80">cafés along the waterfront</p>
+        </div>
+        <div>
+          <p class="font-display text-4xl text-copper mb-2">6am</p>
+          <p class="text-cream/80">doors open, every day</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story teaser -->
+    <section class="max-w-4xl mx-auto px-6 py-20 text-center">
+      <img src="assets/img/beans.svg" alt="" class="h-16 mx-auto mb-6">
+      <h2 class="font-display text-4xl mb-4">From a single roaster to three cafés</h2>
+      <p class="text-lg text-ink/70 mb-6">We started with one secondhand roaster in a boat shed. Ten years on, we still roast every batch by hand.</p>
+      <a href="about.html" class="text-pine font-semibold underline underline-offset-4">Read our story</a>
+    </section>
+  </main>
+
+  <footer class="bg-ink text-cream/70 text-sm">
+    <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row justify-between gap-4">
+      <p>&copy; <span id="year">2023</span> Harbor &amp; Pine Coffee Co.</p>
+      <p>Pier 4, Harbor Street &middot; hello@harborpine.coffee</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

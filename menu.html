@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Harbor &amp; Pine Coffee</title>
+  <meta name="description" content="Espresso, filter, tea and bakes from Harbor & Pine Coffee.">
+  <link rel="icon" href="assets/img/logo.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="bg-cream text-ink font-body">
+
+  <header class="bg-pine text-cream">
+    <nav class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/img/logo.svg" alt="Harbor &amp; Pine Coffee" class="h-10 w-10">
+        <span class="font-display text-xl tracking-wide">Harbor &amp; Pine</span>
+      </a>
+      <ul class="hidden md:flex gap-8 text-sm uppercase tracking-widest">
+        <li><a href="index.html" class="hover:text-copper">Home</a></li>
+        <li><a href="menu.html" class="hover:text-copper">Menu</a></li>
+        <li><a href="locations.html" class="hover:text-copper">Locations</a></li>
+        <li><a href="about.html" class="hover:text-copper">Our story</a></li>
+      </ul>
+      <button id="menu-toggle" class="md:hidden p-2" aria-label="Open menu" aria-expanded="false">
+        <span class="block w-6 h-0.5 bg-cream mb-1.5"></span>
+        <span class="block w-6 h-0.5 bg-cream mb-1.5"></span>
+        <span class="block w-6 h-0.5 bg-cream"></span>
+      </button>
+    </nav>
+    <ul id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-3 text-sm uppercase tracking-widest">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="locations.html">Locations</a></li>
+      <li><a href="about.html">Our story</a></li>
+    </ul>
+  </header>
+
+  <main>
+
+    <section class="bg-pine text-cream">
+      <div class="max-w-6xl mx-auto px-6 py-14">
+        <p class="uppercase tracking-[0.3em] text-copper text-sm mb-3">Menu</p>
+        <h1 class="font-display text-5xl mb-4">What we're pouring</h1>
+        <p class="text-lg text-cream/80 max-w-xl">Every espresso drink is made with our Harbor Blend. Oat, almond and whole milk at no extra charge.</p>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-6 py-16">
+      <div id="menu-sections" class="grid md:grid-cols-2 gap-12"></div>
+    </section>
+
+    <section id="order" class="bg-harbor text-cream">
+      <div class="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="font-display text-4xl mb-4">Order ahead, skip the queue</h2>
+          <p class="text-cream/80 text-lg mb-6">Get the Harbor &amp; Pine app to order from any café and collect at the pickup shelf. Every order earns a star.</p>
+          <a href="https://apps.apple.com" class="inline-block bg-copper text-white px-6 py-3 rounded-full font-semibold">Get the app</a>
+        </div>
+        <img src="assets/img/app-preview.svg" alt="The Harbor &amp; Pine app showing an order of a flat white" class="w-64 mx-auto">
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-ink text-cream/70 text-sm">
+    <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row justify-between gap-4">
+      <p>&copy; <span id="year">2023</span> Harbor &amp; Pine Coffee Co.</p>
+      <p>Pier 4, Harbor Street &middot; hello@harborpine.coffee</p>
+    </div>
+  </footer>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

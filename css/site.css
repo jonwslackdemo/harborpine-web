@@ -1,0 +1,3 @@
+/* Small additions on top of Tailwind. Keep this file short. */
+html { scroll-behavior: smooth; }
+.menu-price { font-variant-numeric: tabular-nums; }
