@@ -35,6 +35,17 @@ for (const img of readdirSync(imgDir)) {
   if (kb > 500) problems.push(`assets/img/${img}: ${kb.toFixed(0)} KB (limit 500 KB)`);
 }
 
+// 5. Every menu price is a finite number.
+const menuSrc = readFileSync(join(root, "js/menu-data.js"), "utf8");
+const menu = new Function("window", menuSrc + "; return window.MENU;")({});
+for (const section of menu) {
+  for (const item of section.items) {
+    if (typeof item.price !== "number" || !Number.isFinite(item.price)) {
+      problems.push(`menu-data.js: "${item.name}" price must be a number, got ${JSON.stringify(item.price)}`);
+    }
+  }
+}
+
 if (problems.length) {
   console.error(`✗ ${problems.length} problem(s):\n` + problems.map((p) => "  - " + p).join("\n"));
   process.exit(1);

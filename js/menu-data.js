@@ -4,7 +4,7 @@ window.MENU = [
     section: "Espresso",
     items: [
       { name: "Espresso", description: "Harbor Blend, double shot", price: 2.6 },
-      { name: "Cortado", description: "Equal parts espresso and steamed milk", price: "3,20" },
+      { name: "Cortado", description: "Equal parts espresso and steamed milk", price: 3.2 },
       { name: "Flat White", description: "Velvety microfoam, double ristretto", price: 3.4 },
       { name: "Latte", description: "Espresso and plenty of steamed milk", price: 3.6 },
       { name: "Maple Pecan Latte", description: "Seasonal: maple, toasted pecan, sea salt", price: 4.2 },
